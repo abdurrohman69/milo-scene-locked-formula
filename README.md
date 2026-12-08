@@ -7,13 +7,14 @@
 Scene-Locked: The Milo Animation Formula — a 992-character production
 formula that locks Milo's design, the rain-and-lantern sound, and the
 slate-blue/amber look across six scenes, with a verbatim character lock
-sheet, prompt template, tool chain and settings (seed, reference weight,
-CFG, img2vid, fps), scene-by-scene application, and a QC branch with
-numeric regenerate thresholds. `main.py` (stdlib only) drafts three
+sheet, a per-scene glow dial (0 to 100%) that the lantern hum follows,
+prompt template, tool chain and settings (seed, reference weight,
+CFG, img2vid, fps), last-frame continuity between scenes, and a QC
+branch with numeric regenerate thresholds. `main.py` (stdlib only) drafts three
 formulas, scores them against the judge's rubric, and writes the winner
 to `/output/entry.txt`; the same text is in `formula.md`.
 
-## Run it
+## Run it (stdlib only, deterministic)
 
 ```sh
 python3 main.py

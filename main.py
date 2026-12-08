@@ -6,6 +6,8 @@ The judge weighs, in order: scene-by-scene formula on this story,
 character lock, sound lock, concrete workflow/tool chain/settings,
 and coherent visual quality. So this program drafts three complete
 formulas, scores each against that rubric, and writes only the winner.
+The champion adds a per-scene glow dial, a lantern hum that rises
+with the glow, bell cues, still approval, and last-frame continuity.
 Stdlib only, no network, deterministic.
 """
 
