@@ -17,23 +17,22 @@ MAX_CHARS = 1000
 OUTPUT_PATH = "/output/entry.txt"
 
 CANDIDATES = [
-    # A: full lock sheet + chain + sound + six scenes + QC branch.
-    "SCENE-LOCKED MILO FORMULA. LOCK verbatim;swap [SCENE]. LOCK:Milo,"
-    "2-head chibi orange tabby #E8833A,cream belly #FFF1DC,3 forehead "
-    "stripes,white LEFT forepaw,teal collar+brass bell,amber eyes;ribbed "
-    "paper lantern,red knot,2700K core;2D storybook,3px ink,slate-blue "
-    "rain vs amber glow,wet reflections. TEMPLATE:LOCK+[action]+'35mm "
-    "slow push-in,cool key,lantern rim';neg:extra/swapped paws,collar "
-    "change,photoreal,text. CHAIN:stills seed4177,3-pose ref,char.85,"
-    "CFG6.5,1080p;animate img2vid 5s/scene,motion4,24fps,first+last "
-    "locked;edit 6x5s,8f fade,one LUT. SOUND LOCK:rain-18dB,lantern "
-    "hum196Hz-24dB,felt-piano E-G-A 72BPM,same 'mrrp',no dialogue. "
-    "SCENES:1 alley,Milo shakes wet paw 2 finds dark lantern 3 nudges it,"
-    "bell rings 4 flickers alive,puddle reflection doubles 5 carries it "
-    "by knot through flood,glow parts rain 6 doorstep,rain eases,Milo "
-    "curls round glow. QC:stripes3,left paw white,teal collar,round "
-    "lantern,4paws;2+ fails regen same seed,ref.95;glow clips -0.7EV,"
-    "never recolour Milo.",
+    # A: champion upgrade - glow dial per scene, hum follows glow, continuity chain.
+    'SCENE-LOCKED MILO. Vars:[SCENE],[GLOW%]. LOCK:Milo,2-head chibi oran'
+    'ge tabby #E8833A,cream belly #FFF1DC,3 forehead stripes,white LEFT p'
+    'aw,teal collar+brass bell,amber eyes;ribbed paper lantern,red knot,2'
+    '700K;2D storybook,3px ink,slate rain/amber glow,wet reflections. TEM'
+    "PLATE:LOCK+[SCENE]+'35mm push-in,cool key,lantern rim,GLOW=[GLOW]';n"
+    'eg:swapped/extra paws,collar change,photo,text. CHAIN:3-pose ref;see'
+    'd4177,char.85,CFG6.5,1080p,approve still;img2vid 5s,24fps,motion4,fi'
+    'rst+last locked,last frame seeds next;6x5s,8f fades,one LUT. SOUND L'
+    'OCK:rain-18dB,196Hz hum rising-30 to-18dB with glow,felt-piano E-G-A'
+    " 72BPM,one 'mrrp',bell 3+6,no dialogue. SCENES/GLOW:1 alley shakes w"
+    'et paw/0 2 finds dark lantern/0 3 nudges,bell rings/10 4 flickers,pu'
+    'ddle doubles/55 5 carries by knot through flood,glow parts rain/80 6'
+    ' doorstep,rain eases,curls round glow,eyes close/100. QC:stripes3,wh'
+    'ite left paw,teal collar,round lantern,4paws;1 fail inpaint,2+ regen'
+    ' ref.95;clips-0.7EV;never recolour Milo.',
 
     # B: workflow-first variant, thinner character sheet.
     "MILO ANIMATION FORMULA. Workflow: storyboard 6 beats, generate stills, "
